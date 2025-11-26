@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+  <Transactions>
+    <Transaction>2025/11/25 19:41:19.332,=C:\Users\princ\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/11/25 19:42:42.879,=C:\Users\princ\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2025/11/25 19:44:57.979,C:\Users\princ\OneDrive\Área de Trabalho\Aula25.11\ModeloContaBancaria.pas=C:\Users\princ\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2025/11/25 19:46:12.078,C:\Users\princ\OneDrive\Área de Trabalho\Aula25.11\TelaPrincipal.dfm=C:\Users\princ\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2025/11/25 19:46:12.078,C:\Users\princ\OneDrive\Área de Trabalho\Aula25.11\TelaPrincipal.pas=C:\Users\princ\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/11/25 19:46:27.996,C:\Users\princ\OneDrive\Área de Trabalho\Aula25.11\ContaBancaria.dproj=C:\Users\princ\OneDrive\Documentos\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
